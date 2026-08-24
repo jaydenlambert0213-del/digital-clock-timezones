@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕐 World Clock</h1>
+            <p class="subtitle">Current time across multiple time zones</p>
+        </header>
+
+        <div class="controls">
+            <div class="timezone-input">
+                <input 
+                    type="text" 
+                    id="timezoneInput" 
+                    placeholder="Add timezone (e.g., America/New_York, Europe/London)..."
+                    class="input-field"
+                >
+                <button id="addBtn" class="btn btn-add">+ Add Timezone</button>
+            </div>
+            <div class="button-group">
+                <button id="resetBtn" class="btn btn-reset">Reset to Default</button>
+                <button id="toggleFormatBtn" class="btn btn-toggle">Toggle 12/24 Hour</button>
+            </div>
+        </div>
+
+        <div class="clocks-grid" id="clocksContainer">
+            <!-- Clocks will be dynamically inserted here -->
+        </div>
+
+        <div class="timezone-list">
+            <h2>Available Time Zones</h2>
+            <p id="timezoneCount">Loaded: 0 timezones</p>
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="tzSearch" 
+                    placeholder="Search timezones..."
+                    class="input-field"
+                >
+            </div>
+            <div class="timezone-tags" id="timezoneTagsContainer">
+                <!-- Timezone tags will be populated here -->
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Digital Clock Application | Displaying time across the globe</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
